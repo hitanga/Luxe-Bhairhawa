@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Bhairahawa",
+  "description": "Luxe Bhairahawa - Premium hospitality landing page with interactive room viewing, amenities, online inquiry booking forms, and guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

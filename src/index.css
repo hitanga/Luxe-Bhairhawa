@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500;8..144,600;8..144,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Roboto Flex", system-ui, sans-serif;
+
+  --color-primary: #0f172a;
+  --color-secondary: #d4a017;
+  --color-surface: #f8f9ff;
+  --color-surface-container: #eff4ff;
+  --color-primary-container: #0f172a;
+  --color-on-primary-container: #dae2fd;
+  --color-outline-variant: #c6c6cd;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    font-family: var(--font-body);
+  }
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(212, 160, 23, 0.2);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
